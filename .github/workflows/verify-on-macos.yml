@@ -33,4 +33,6 @@ jobs:
     - name: Build
       run: npm run build
     - name: Check syntax
-      run: node dist/index.js
+      run: |
+        ./bin/file-to-stdin README.md cat
+        ./bin/stdout-to-file out cat README
