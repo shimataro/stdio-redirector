@@ -28,6 +28,10 @@ file-to-stdin file command
 stdout-to-file file command
 ```
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 [image-build-windows]: https://github.com/shimataro/stdio-redirector/workflows/Windows/badge.svg
 [link-build-windows]: https://github.com/shimataro/stdio-redirector/actions?query=workflow%3AWindows
 [image-build-macos]: https://github.com/shimataro/stdio-redirector/workflows/macOS/badge.svg
